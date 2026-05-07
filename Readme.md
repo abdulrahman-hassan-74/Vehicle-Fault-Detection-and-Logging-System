@@ -211,42 +211,7 @@ Returning to Menu...
 | Ultrasonic | Control ECU | Trigger + Echo |
 | EEPROM | Control ECU | External 24C16 via I2C |
 
----
 
-## 📁 Project Structure
-
-```
-VFDLS_Workspace/
-│
-├── HMI_ECU/
-│   ├── Application/
-│   │   └── main.c
-│   ├── HAL/
-│   │   ├── LCD/
-│   │   └── Keypad/
-│   └── MCAL/
-│       ├── GPIO/
-│       ├── UART/
-│       └── Timer/
-│
-├── Control_ECU/
-│   ├── Application/
-│   │   └── main.c
-│   ├── HAL/
-│   │   ├── Motor/
-│   │   ├── LM35/
-│   │   ├── EEPROM/
-│   │   └── Ultrasonic/
-│   └── MCAL/
-│       ├── GPIO/
-│       ├── UART/
-│       ├── ADC/
-│       ├── PWM/
-│       ├── I2C/
-│       └── ICU/
-│
-└── Proteus_Simulation/
-    └── VFDLS.pdsprj
 ```
 
 ---
